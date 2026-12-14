@@ -4,6 +4,8 @@
 // hidup di strategy.ts agar bisa diuji dan diaudit terpisah,
 // sementara SDK vendored menangani protokol replay resmi.
 // Modal paper sepuluh SOL, tanpa jaringan, tanpa rahasia.
+// Strategi ditulis ulang fresh: momentum selektif, anti-rug,
+// take-profit bertingkat, trailing, dan cooldown per mint.
 
 import { runBot } from "./vendor/makefun-bot.ts";
 import { createStrategy, DEFAULT_PARAMS } from "./strategy.ts";
